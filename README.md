@@ -1,4 +1,4 @@
-# Simple Counter Website
+# Simple Counter
 
 This is a simple counter website that allows users to increment and decrement a counter value. The project is built using HTML, CSS, and JavaScript.
 
